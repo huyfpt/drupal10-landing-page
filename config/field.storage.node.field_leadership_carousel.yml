@@ -1,0 +1,21 @@
+uuid: 42693d9e-0bfd-4bd4-8405-bd4daf7db604
+langcode: en
+status: true
+dependencies:
+  module:
+    - entity_reference_revisions
+    - node
+    - paragraphs
+id: node.field_leadership_carousel
+field_name: field_leadership_carousel
+entity_type: node
+type: entity_reference_revisions
+settings:
+  target_type: paragraph
+module: entity_reference_revisions
+locked: false
+cardinality: 4
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

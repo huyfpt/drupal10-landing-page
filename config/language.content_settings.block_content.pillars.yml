@@ -1,0 +1,18 @@
+uuid: b6429d55-561c-4662-b444-9086df49db84
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.pillars
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: false
+    bundle_settings:
+      untranslatable_fields_hide: '0'
+id: block_content.pillars
+target_entity_type_id: block_content
+target_bundle: pillars
+default_langcode: current_interface
+language_alterable: false

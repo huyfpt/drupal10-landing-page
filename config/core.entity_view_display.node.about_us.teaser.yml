@@ -1,0 +1,55 @@
+uuid: 11305c99-1c65-429d-966a-e4ae8878b09f
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.about_us.body
+    - field.field.node.about_us.field_background_color
+    - field.field.node.about_us.field_core_values
+    - field.field.node.about_us.field_core_values_description
+    - field.field.node.about_us.field_core_values_title
+    - field.field.node.about_us.field_highlight
+    - field.field.node.about_us.field_leadership
+    - field.field.node.about_us.field_leadership_carousel
+    - field.field.node.about_us.field_metatag
+    - field.field.node.about_us.field_pillars
+    - field.field.node.about_us.field_pillars_description
+    - field.field.node.about_us.field_pillars_link
+    - field.field.node.about_us.field_pillars_title
+    - node.type.about_us
+  module:
+    - text
+    - user
+id: node.about_us.teaser
+targetEntityType: node
+bundle: about_us
+mode: teaser
+content:
+  body:
+    type: text_summary_or_trimmed
+    label: hidden
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_background_color: true
+  field_core_values: true
+  field_core_values_description: true
+  field_core_values_title: true
+  field_highlight: true
+  field_leadership: true
+  field_leadership_carousel: true
+  field_metatag: true
+  field_pillars: true
+  field_pillars_description: true
+  field_pillars_link: true
+  field_pillars_title: true
+  langcode: true

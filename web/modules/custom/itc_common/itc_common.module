@@ -1,0 +1,53 @@
+<?php
+/**
+ * Implements hook_preprocess_field_group().
+ */
+function itc_common_preprocess_field_group_html_element(&$variables) {
+  $emlement = $variables['element'];
+  if ($emlement ['#group_name'] === 'group_image' && $emlement ['#bundle'] === 'highlight') {
+    $variables['attributes'] = $emlement['#attributes'];
+    $position = $emlement['field_image_position'][0]['#markup'] ?? '';
+    if ($position) {
+      $variables['attributes']['class'][] = 'img-position-'.$position;
+    }
+  }
+  if (
+    isset($emlement ['#group_name']) &&
+    $emlement ['#group_name'] === 'group_main_content' &&
+    $emlement ['#bundle'] === 'about_us'
+  ) {
+    $variables['attributes'] = $emlement['#attributes'];
+    $color = $emlement['field_background_color'][0]['#markup'] ?? '';
+    if ($color) {
+      $variables['attributes']['style'][] = 'background-color: ' . $color . ';';
+      $variables['attributes']['class'][] = 'main-content-abu';
+    }
+  }
+}
+
+
+/**
+ * Implements hook_entity_view_alter().
+ */
+function itc_common_entity_view_alter(array &$build, \Drupal\Core\Entity\EntityInterface $entity, \Drupal\Core\Entity\Display\EntityViewDisplayInterface $display) {
+  // Hide fields based on entity type and bundle
+  $fields_to_hide = [
+    'node' => [
+      'about_us' => ['field_background_color'],
+    ],
+    'paragraph' => [
+      'highlight' => ['field_image_position'],
+    ],
+  ];
+
+  $entity_type = $entity->getEntityTypeId();
+  $bundle = $entity->bundle();
+
+  if (isset($fields_to_hide[$entity_type][$bundle])) {
+    foreach ($fields_to_hide[$entity_type][$bundle] as $field) {
+      if (isset($build[$field])) {
+        $build[$field]['#access'] = FALSE;
+      }
+    }
+  }
+}

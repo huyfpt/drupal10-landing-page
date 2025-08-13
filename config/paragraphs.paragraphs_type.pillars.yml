@@ -1,0 +1,10 @@
+uuid: 3a9bff7f-cb52-4e9c-a5f2-dd4a25f71b39
+langcode: en
+status: true
+dependencies: {  }
+id: pillars
+label: Pillars
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

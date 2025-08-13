@@ -1,0 +1,22 @@
+uuid: 57cd0e3e-3848-41b6-ad78-b538e6a46db5
+langcode: en
+status: true
+dependencies:
+  module:
+    - help
+  theme:
+    - itc_theme
+_core:
+  default_config_hash: VfPFqqxfkomud5CO8DUijw85QIl9GIxh_nIxLOYESxg
+id: itc_theme_help
+theme: itc_theme
+region: header
+weight: 0
+provider: null
+plugin: help_block
+settings:
+  id: help_block
+  label: Help
+  label_display: '0'
+  provider: help
+visibility: {  }

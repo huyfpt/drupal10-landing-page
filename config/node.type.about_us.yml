@@ -1,0 +1,18 @@
+uuid: fdb18977-7d0c-4251-82bb-3bf8f2e1b771
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus:
+      - main
+    parent: 'main:'
+name: 'About us'
+type: about_us
+description: null
+help: null
+new_revision: false
+preview_mode: 1
+display_submitted: true

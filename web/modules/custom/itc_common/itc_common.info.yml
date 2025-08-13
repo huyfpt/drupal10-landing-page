@@ -1,0 +1,5 @@
+name: ITC Common
+type: module
+description: "Common functionality for ITC modules."
+core_version_requirement: '^10 || ^11'
+package: 'ITC'

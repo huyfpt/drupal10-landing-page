@@ -1,0 +1,327 @@
+uuid: ae8d860e-45d0-4a18-97f3-49b751c794ce
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.about_us.body
+    - field.field.node.about_us.field_background_color
+    - field.field.node.about_us.field_core_values
+    - field.field.node.about_us.field_core_values_description
+    - field.field.node.about_us.field_core_values_title
+    - field.field.node.about_us.field_highlight
+    - field.field.node.about_us.field_leadership
+    - field.field.node.about_us.field_leadership_carousel
+    - field.field.node.about_us.field_metatag
+    - field.field.node.about_us.field_pillars
+    - field.field.node.about_us.field_pillars_description
+    - field.field.node.about_us.field_pillars_link
+    - field.field.node.about_us.field_pillars_title
+    - node.type.about_us
+  module:
+    - ds
+    - entity_reference_revisions
+    - field_group
+    - link
+    - options
+    - slick_paragraphs
+    - text
+    - user
+third_party_settings:
+  field_group:
+    group_main_content:
+      children:
+        - node_title
+        - body
+        - field_background_color
+      label: 'Main Content'
+      parent_name: ''
+      region: ds_content
+      weight: 0
+      format_type: html_element
+      format_settings:
+        classes: main-contain-abu
+        show_empty_fields: false
+        id: ''
+        label_as_html: false
+        element: div
+        show_label: false
+        label_element: h3
+        label_element_classes: ''
+        attributes: ''
+        effect: none
+        speed: fast
+    group_sub_content:
+      children: {  }
+      label: 'Sub Content'
+      parent_name: ''
+      region: hidden
+      weight: 16
+      format_type: html_element
+      format_settings:
+        classes: sub-content-abu
+        show_empty_fields: false
+        id: ''
+        label_as_html: false
+        element: div
+        show_label: false
+        label_element: h3
+        label_element_classes: ''
+        attributes: ''
+        effect: none
+        speed: fast
+    group_pillars:
+      children:
+        - field_pillars_title
+        - field_pillars_description
+        - field_pillars
+        - field_pillars_link
+      label: Pillars
+      parent_name: ''
+      region: ds_content
+      weight: 1
+      format_type: html_element
+      format_settings:
+        classes: pillars-abu
+        show_empty_fields: false
+        id: ''
+        label_as_html: false
+        element: div
+        show_label: false
+        label_element: h3
+        label_element_classes: ''
+        attributes: ''
+        effect: none
+        speed: fast
+    group_highlight:
+      children:
+        - field_highlight
+      label: Highlight
+      parent_name: ''
+      region: ds_content
+      weight: 2
+      format_type: html_element
+      format_settings:
+        classes: highlight-abu
+        show_empty_fields: false
+        id: ''
+        label_as_html: false
+        element: div
+        show_label: false
+        label_element: h3
+        label_element_classes: ''
+        attributes: ''
+        effect: none
+        speed: fast
+    group_core_values:
+      children:
+        - field_core_values_title
+        - field_core_values_description
+        - field_core_values
+      label: 'Core values'
+      parent_name: ''
+      region: ds_content
+      weight: 3
+      format_type: html_element
+      format_settings:
+        classes: values-abu
+        show_empty_fields: false
+        id: ''
+        label_as_html: false
+        element: div
+        show_label: false
+        label_element: h3
+        label_element_classes: ''
+        attributes: ''
+        effect: none
+        speed: fast
+    group_leadership:
+      children:
+        - field_leadership
+        - field_leadership_carousel
+      label: Leadership
+      parent_name: ''
+      region: ds_content
+      weight: 4
+      format_type: html_element
+      format_settings:
+        classes: leadership-abu
+        show_empty_fields: false
+        id: ''
+        label_as_html: false
+        element: div
+        show_label: false
+        label_element: h3
+        label_element_classes: ''
+        attributes: ''
+        effect: none
+        speed: fast
+  ds:
+    layout:
+      id: ds_1col
+      library: null
+      disable_css: false
+      entity_classes: all_classes
+      settings:
+        label: ''
+        classes:
+          layout_class: {  }
+        wrappers:
+          ds_content: div
+        outer_wrapper: div
+        attributes: ''
+        link_attribute: ''
+        link_custom: ''
+    regions:
+      ds_content:
+        - group_main_content
+        - node_title
+        - group_pillars
+        - body
+        - group_highlight
+        - field_background_color
+        - field_pillars_title
+        - field_highlight
+        - group_core_values
+        - field_pillars_description
+        - group_leadership
+        - field_pillars
+        - field_pillars_link
+        - field_core_values_title
+        - field_core_values_description
+        - field_core_values
+        - field_leadership
+        - field_leadership_carousel
+    fields:
+      node_title:
+        plugin_id: node_title
+        weight: 1
+        label: hidden
+        formatter: default
+id: node.about_us.default
+targetEntityType: node
+bundle: about_us
+mode: default
+content:
+  body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: ds_content
+  field_background_color:
+    type: list_key
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: ds_content
+  field_core_values:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 18
+    region: ds_content
+  field_core_values_description:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 17
+    region: ds_content
+  field_core_values_title:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 16
+    region: ds_content
+  field_highlight:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 3
+    region: ds_content
+  field_leadership:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 18
+    region: ds_content
+  field_leadership_carousel:
+    type: slick_paragraphs_vanilla
+    label: hidden
+    settings:
+      optionset: 1_item
+      view_mode: default
+      cache: 0
+      admin_uri: '/drupal10-landing-page/web/admin/structure/types/manage/about_us/display?ajax_form=1&_wrapper_format=drupal_ajax'
+      use_lb: false
+      use_theme_field: false
+      skin: ''
+      overridables:
+        arrows: '0'
+        autoplay: '0'
+        dots: '0'
+        draggable: '0'
+        infinite: '0'
+        mouseWheel: '0'
+        randomize: '0'
+        variableWidth: '0'
+      override: false
+      skin_arrows: ''
+      skin_dots: ''
+    third_party_settings:
+      ds:
+        ds_limit: ''
+    weight: 19
+    region: ds_content
+  field_pillars:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 5
+    region: ds_content
+  field_pillars_description:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 4
+    region: ds_content
+  field_pillars_link:
+    type: link_separate
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 6
+    region: ds_content
+  field_pillars_title:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 3
+    region: ds_content
+hidden:
+  field_metatag: true
+  langcode: true
+  links: true

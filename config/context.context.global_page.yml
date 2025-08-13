@@ -1,0 +1,127 @@
+uuid: f1ad23ab-9dde-4907-a70c-a280a4f5237c
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.main
+  module:
+    - lang_dropdown
+    - system
+label: 'Global Page'
+name: global_page
+group: Master
+description: ''
+requireAllConditions: false
+disabled: false
+conditions:
+  request_path:
+    id: request_path
+    negate: false
+    uuid: d54e55a1-0972-4019-936f-d650906d49fe
+    context_mapping: {  }
+    pages: '/*'
+  current_theme:
+    id: current_theme
+    negate: false
+    uuid: ad2b7f65-fb55-4080-b4fd-338f1f967a55
+    context_mapping: {  }
+    theme: itc_theme
+reactions:
+  blocks:
+    id: blocks
+    uuid: b16c2da8-5e32-498c-b2fe-541db55e5d13
+    blocks:
+      c80fda88-7b5b-40f9-b484-47142357d83f:
+        uuid: c80fda88-7b5b-40f9-b484-47142357d83f
+        id: 'system_menu_block:main'
+        label: 'Main navigation'
+        provider: system
+        label_display: '0'
+        region: primary_menu
+        weight: '-2'
+        custom_id: system_menu_block_main
+        theme: itc_theme
+        css_class: ''
+        unique: 0
+        context_id: global_page
+        context_mapping: {  }
+        level: '1'
+        depth: '0'
+        expand_all_items: 0
+        third_party_settings: {  }
+      77468e0f-fe83-4794-ac11-c6763a679571:
+        uuid: 77468e0f-fe83-4794-ac11-c6763a679571
+        id: system_main_block
+        label: 'Main page content'
+        provider: system
+        label_display: '0'
+        region: content
+        weight: '0'
+        custom_id: system_main_block
+        theme: itc_theme
+        css_class: ''
+        unique: 0
+        context_id: global_page
+        context_mapping: {  }
+        third_party_settings: {  }
+      68022213-6554-4ee6-8542-7c5444a56b03:
+        uuid: 68022213-6554-4ee6-8542-7c5444a56b03
+        id: system_branding_block
+        label: 'Site branding'
+        provider: system
+        label_display: '0'
+        region: header
+        weight: '0'
+        custom_id: system_branding_block
+        theme: itc_theme
+        css_class: ''
+        unique: 0
+        context_id: global_page
+        context_mapping: {  }
+        use_site_logo: 1
+        use_site_name: 0
+        use_site_slogan: 0
+        third_party_settings: {  }
+      71602d49-ea81-4797-981b-6d3f635d2747:
+        uuid: 71602d49-ea81-4797-981b-6d3f635d2747
+        id: 'language_dropdown_block:language_interface'
+        label: 'Language dropdown switcher'
+        provider: lang_dropdown
+        label_display: '0'
+        region: primary_menu
+        weight: '0'
+        custom_id: language_dropdown_block_language_interface
+        theme: itc_theme
+        css_class: ''
+        unique: 0
+        context_id: global_page
+        context_mapping: {  }
+        showall: 0
+        hide_only_one: 1
+        tohome: 0
+        width: '165'
+        display: '0'
+        widget: '0'
+        msdropdown:
+          visible_rows: '5'
+          rounded: 1
+          animation: slideDown
+          event: click
+          skin: ldsSkin
+          custom_skin: ''
+        chosen:
+          disable_search: 1
+          no_results_text: 'No language match'
+        ddslick:
+          ddslick_height: '0'
+          showSelectedHTML: 1
+          imagePosition: left
+          skin: ddsDefault
+          custom_skin: ''
+        languageicons:
+          flag_position: 1
+        hidden_languages: {  }
+        third_party_settings: {  }
+    include_default_blocks: 0
+    saved: false
+weight: 0

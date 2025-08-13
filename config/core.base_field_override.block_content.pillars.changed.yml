@@ -1,0 +1,18 @@
+uuid: 3264dc8d-2913-4b05-9884-2d07b636c9ee
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.pillars
+id: block_content.pillars.changed
+field_name: changed
+entity_type: block_content
+bundle: pillars
+label: Changed
+description: 'The time that the content block was last edited.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

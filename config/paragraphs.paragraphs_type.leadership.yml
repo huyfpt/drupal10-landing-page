@@ -1,0 +1,10 @@
+uuid: 9203cc58-2fcd-4965-8d87-2b8077501f31
+langcode: en
+status: true
+dependencies: {  }
+id: leadership
+label: Leadership
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

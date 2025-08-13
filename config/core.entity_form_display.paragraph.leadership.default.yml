@@ -1,0 +1,54 @@
+uuid: 1ff886e6-ee6e-490c-8740-eee53ac1aae6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.leadership.field_description
+    - field.field.paragraph.leadership.field_image
+    - field.field.paragraph.leadership.field_job
+    - field.field.paragraph.leadership.field_title
+    - image.style.thumbnail
+    - paragraphs.paragraphs_type.leadership
+  module:
+    - image
+    - text
+id: paragraph.leadership.default
+targetEntityType: paragraph
+bundle: leadership
+mode: default
+content:
+  field_description:
+    type: text_textarea
+    weight: 3
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_image:
+    type: image_image
+    weight: 0
+    region: content
+    settings:
+      progress_indicator: throbber
+      preview_image_style: thumbnail
+    third_party_settings: {  }
+  field_job:
+    type: string_textfield
+    weight: 2
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_title:
+    type: string_textfield
+    weight: 1
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

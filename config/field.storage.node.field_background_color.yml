@@ -1,0 +1,27 @@
+uuid: fa2a0c40-56a1-4c19-96f5-a377ebc2485d
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_background_color
+field_name: field_background_color
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: '#ff0000'
+      label: Red
+    -
+      value: '#000000'
+      label: White
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

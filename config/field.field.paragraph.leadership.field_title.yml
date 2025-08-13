@@ -1,0 +1,19 @@
+uuid: 7c5f98ae-e060-4fac-89cb-42619a8297c1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_title
+    - paragraphs.paragraphs_type.leadership
+id: paragraph.leadership.field_title
+field_name: field_title
+entity_type: paragraph
+bundle: leadership
+label: Title
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

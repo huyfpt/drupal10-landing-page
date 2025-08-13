@@ -1,0 +1,22 @@
+uuid: 85ce646b-2f7b-4548-a449-149d2d2135e4
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - itc_theme
+_core:
+  default_config_hash: VhBzWb7lMRtIOg9G7VSw_0uopi-7zXeHq4vXqqV1HFE
+id: itc_theme_breadcrumbs
+theme: itc_theme
+region: breadcrumb
+weight: 0
+provider: null
+plugin: system_breadcrumb_block
+settings:
+  id: system_breadcrumb_block
+  label: Breadcrumbs
+  label_display: '0'
+  provider: system
+visibility: {  }

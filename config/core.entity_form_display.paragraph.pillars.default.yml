@@ -1,0 +1,35 @@
+uuid: 014b2c00-0ba9-410e-8f0c-f1b1903cb11a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.pillars.field_image
+    - field.field.paragraph.pillars.field_title
+    - image.style.thumbnail
+    - paragraphs.paragraphs_type.pillars
+  module:
+    - image
+id: paragraph.pillars.default
+targetEntityType: paragraph
+bundle: pillars
+mode: default
+content:
+  field_image:
+    type: image_image
+    weight: 0
+    region: content
+    settings:
+      progress_indicator: throbber
+      preview_image_style: thumbnail
+    third_party_settings: {  }
+  field_title:
+    type: string_textfield
+    weight: 1
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

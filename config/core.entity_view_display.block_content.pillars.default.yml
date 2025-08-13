@@ -1,0 +1,23 @@
+uuid: e4cc0eb3-252a-458b-9458-57fb7ef3c073
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.pillars
+    - field.field.block_content.pillars.body
+  module:
+    - text
+id: block_content.pillars.default
+targetEntityType: block_content
+bundle: pillars
+mode: default
+content:
+  body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  langcode: true

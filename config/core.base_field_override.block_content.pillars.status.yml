@@ -1,0 +1,22 @@
+uuid: 2db09800-06c7-4978-83ac-60af296101f7
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.pillars
+id: block_content.pillars.status
+field_name: status
+entity_type: block_content
+bundle: pillars
+label: Published
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

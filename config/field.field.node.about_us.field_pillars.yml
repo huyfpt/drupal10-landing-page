@@ -1,0 +1,43 @@
+uuid: de0a4c8d-382f-40c3-b72e-72ca1d99b896
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_pillars
+    - node.type.about_us
+    - paragraphs.paragraphs_type.pillars
+  module:
+    - entity_reference_revisions
+id: node.about_us.field_pillars
+field_name: field_pillars
+entity_type: node
+bundle: about_us
+label: Pillars
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      pillars: pillars
+    negate: 0
+    target_bundles_drag_drop:
+      core_values:
+        weight: 6
+        enabled: false
+      highlight:
+        weight: 7
+        enabled: false
+      leadership:
+        weight: 8
+        enabled: false
+      pillars:
+        weight: 9
+        enabled: true
+      wrapper_pillars:
+        weight: 10
+        enabled: false
+field_type: entity_reference_revisions

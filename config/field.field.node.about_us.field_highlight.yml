@@ -1,0 +1,40 @@
+uuid: 8418fe5a-8828-4ed5-b6ba-bd134ca41a3f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_highlight
+    - node.type.about_us
+    - paragraphs.paragraphs_type.highlight
+  module:
+    - entity_reference_revisions
+id: node.about_us.field_highlight
+field_name: field_highlight
+entity_type: node
+bundle: about_us
+label: Highlight
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      highlight: highlight
+    negate: 0
+    target_bundles_drag_drop:
+      core_values:
+        weight: 5
+        enabled: false
+      highlight:
+        weight: 6
+        enabled: true
+      leadership:
+        weight: 7
+        enabled: false
+      pillars:
+        weight: 8
+        enabled: false
+field_type: entity_reference_revisions

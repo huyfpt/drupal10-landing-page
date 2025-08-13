@@ -1,0 +1,19 @@
+display:
+  default:
+    display_title: 預設
+    display_options:
+      fields:
+        changed:
+          separator: ', '
+      exposed_form:
+        options:
+          submit_button: 套用
+          reset_button_label: 重設
+          exposed_sorts_label: 排序依據
+          sort_desc_label: 遞減
+      empty:
+        area_text_custom:
+          content: 沒有可用的內容。
+      use_more_text: 更多
+  block_1:
+    display_title: 區塊

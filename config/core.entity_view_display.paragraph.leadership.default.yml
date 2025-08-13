@@ -1,0 +1,99 @@
+uuid: 0e295feb-2c2a-4cd1-8ad0-ff19f83f9008
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.leadership.field_description
+    - field.field.paragraph.leadership.field_image
+    - field.field.paragraph.leadership.field_job
+    - field.field.paragraph.leadership.field_title
+    - image.style.large
+    - paragraphs.paragraphs_type.leadership
+  module:
+    - field_group
+    - image
+    - text
+third_party_settings:
+  field_group:
+    group_content_left:
+      children:
+        - field_image
+      label: 'Content Left'
+      parent_name: ''
+      region: content
+      weight: 0
+      format_type: html_element
+      format_settings:
+        classes: leader-left
+        show_empty_fields: false
+        id: ''
+        label_as_html: false
+        element: div
+        show_label: false
+        label_element: h3
+        label_element_classes: ''
+        attributes: ''
+        effect: none
+        speed: fast
+    group_content_right:
+      children:
+        - field_title
+        - field_job
+        - field_description
+      label: 'Content Right'
+      parent_name: ''
+      region: content
+      weight: 1
+      format_type: html_element
+      format_settings:
+        classes: leader-right
+        show_empty_fields: false
+        id: ''
+        label_as_html: false
+        element: div
+        show_label: false
+        label_element: h3
+        label_element_classes: ''
+        attributes: ''
+        effect: none
+        speed: fast
+id: paragraph.leadership.default
+targetEntityType: paragraph
+bundle: leadership
+mode: default
+content:
+  field_description:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_image:
+    type: image
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: large
+      image_loading:
+        attribute: eager
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_job:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_title:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden: {  }

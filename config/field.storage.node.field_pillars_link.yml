@@ -1,0 +1,19 @@
+uuid: a32c2c5b-6b3b-4360-bc2b-89099db1da76
+langcode: en
+status: true
+dependencies:
+  module:
+    - link
+    - node
+id: node.field_pillars_link
+field_name: field_pillars_link
+entity_type: node
+type: link
+settings: {  }
+module: link
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

@@ -1,0 +1,45 @@
+uuid: 6fef37fa-8d46-4fef-86a7-fe9baa5ced6d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.core_values.field_description
+    - field.field.paragraph.core_values.field_image
+    - field.field.paragraph.core_values.field_title
+    - image.style.thumbnail
+    - paragraphs.paragraphs_type.core_values
+  module:
+    - image
+    - text
+id: paragraph.core_values.default
+targetEntityType: paragraph
+bundle: core_values
+mode: default
+content:
+  field_description:
+    type: text_textarea
+    weight: 2
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_image:
+    type: image_image
+    weight: 0
+    region: content
+    settings:
+      progress_indicator: throbber
+      preview_image_style: thumbnail
+    third_party_settings: {  }
+  field_title:
+    type: string_textfield
+    weight: 1
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

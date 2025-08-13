@@ -1,0 +1,21 @@
+uuid: 45bf4bb0-7f0d-4a76-8382-2d66121a3def
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_background_color
+    - node.type.about_us
+  module:
+    - options
+id: node.about_us.field_background_color
+field_name: field_background_color
+entity_type: node
+bundle: about_us
+label: 'Background Color'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

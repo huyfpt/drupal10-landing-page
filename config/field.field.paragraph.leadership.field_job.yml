@@ -1,0 +1,19 @@
+uuid: cca08d0b-ce12-4d94-9f39-0a37cbb9e5df
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_job
+    - paragraphs.paragraphs_type.leadership
+id: paragraph.leadership.field_job
+field_name: field_job
+entity_type: paragraph
+bundle: leadership
+label: Job
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

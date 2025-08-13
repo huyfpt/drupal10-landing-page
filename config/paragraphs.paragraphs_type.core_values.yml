@@ -1,0 +1,10 @@
+uuid: 416295de-819c-4b5c-8f50-175cd8ce448f
+langcode: en
+status: true
+dependencies: {  }
+id: core_values
+label: 'Core values'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

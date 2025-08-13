@@ -1,0 +1,18 @@
+uuid: 529dfc2a-b947-4782-84d0-a211f1f309c8
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.pillars
+id: block_content.pillars.info
+field_name: info
+entity_type: block_content
+bundle: pillars
+label: 'Block description'
+description: 'A brief description of your block.'
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

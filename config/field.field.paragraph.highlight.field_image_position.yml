@@ -1,0 +1,21 @@
+uuid: cfe05cc0-8093-4d2e-ae8f-b3a0202a9c79
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_image_position
+    - paragraphs.paragraphs_type.highlight
+  module:
+    - options
+id: paragraph.highlight.field_image_position
+field_name: field_image_position
+entity_type: paragraph
+bundle: highlight
+label: 'Image Position'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

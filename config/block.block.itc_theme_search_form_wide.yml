@@ -1,0 +1,23 @@
+uuid: bac986af-58ad-4579-bf54-353d2e81ed4a
+langcode: en
+status: true
+dependencies:
+  module:
+    - search
+  theme:
+    - itc_theme
+_core:
+  default_config_hash: imMyHD6LYci0gtXq56qr9ZKGHzbEG9uFydrN5EhKtSU
+id: itc_theme_search_form_wide
+theme: itc_theme
+region: secondary_menu
+weight: -5
+provider: null
+plugin: search_form_block
+settings:
+  id: search_form_block
+  label: 'Search form (wide)'
+  label_display: '0'
+  provider: search
+  page_id: ''
+visibility: {  }
